@@ -52,4 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/ranitadhikari2023/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/ranitadhikari2023/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
