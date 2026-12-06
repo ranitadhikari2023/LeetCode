@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ranitadhikari2023/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/ranitadhikari2023/LeetCode/tree/master/0069-sqrtx) |
 | [1201-ugly-number-iii](https://github.com/ranitadhikari2023/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/ranitadhikari2023/LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/ranitadhikari2023/LeetCode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/ranitadhikari2023/LeetCode/tree/master/0069-sqrtx) |
 | [1201-ugly-number-iii](https://github.com/ranitadhikari2023/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/ranitadhikari2023/LeetCode/tree/master/3360-stone-removal-game) |
 ## Simulation
@@ -150,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ranitadhikari2023/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ranitadhikari2023/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
