@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ranitadhikari2023/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ranitadhikari2023/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/ranitadhikari2023/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3934-smallest-unique-subarray](https://github.com/ranitadhikari2023/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ranitadhikari2023/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -159,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ranitadhikari2023/LeetCode/tree/master/0069-sqrtx) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/ranitadhikari2023/LeetCode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
