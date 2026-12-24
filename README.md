@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/ranitadhikari2023/LeetCode/tree/master/0058-length-of-last-word) |
+| [0481-magical-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0481-magical-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ranitadhikari2023/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ranitadhikari2023/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0481-magical-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0481-magical-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ranitadhikari2023/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ranitadhikari2023/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/ranitadhikari2023/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
