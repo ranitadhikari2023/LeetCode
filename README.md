@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/ranitadhikari2023/LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/ranitadhikari2023/LeetCode/tree/master/0066-plus-one) |
+| [0219-contains-duplicate-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ranitadhikari2023/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ranitadhikari2023/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ranitadhikari2023/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [2262-total-appeal-of-a-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/2262-total-appeal-of-a-string) |
@@ -234,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ranitadhikari2023/LeetCode/tree/master/0319-bulb-switcher) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
