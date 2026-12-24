@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ranitadhikari2023/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/ranitadhikari2023/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ranitadhikari2023/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ranitadhikari2023/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/ranitadhikari2023/LeetCode/tree/master/0058-length-of-last-word) |
 | [0481-magical-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0481-magical-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/ranitadhikari2023/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/ranitadhikari2023/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ranitadhikari2023/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ranitadhikari2023/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -240,4 +242,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/ranitadhikari2023/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/ranitadhikari2023/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 <!---LeetCode Topics End-->
