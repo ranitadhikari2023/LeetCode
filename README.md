@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/ranitadhikari2023/LeetCode/tree/master/0058-length-of-last-word) |
+| [0394-decode-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ranitadhikari2023/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0481-magical-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0481-magical-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ranitadhikari2023/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0394-decode-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/ranitadhikari2023/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ranitadhikari2023/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
@@ -272,5 +274,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ranitadhikari2023/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0394-decode-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0394-decode-string) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 <!---LeetCode Topics End-->
