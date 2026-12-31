@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/ranitadhikari2023/LeetCode/tree/master/0058-length-of-last-word) |
+| [0093-restore-ip-addresses](https://github.com/ranitadhikari2023/LeetCode/tree/master/0093-restore-ip-addresses) |
 | [0394-decode-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ranitadhikari2023/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0481-magical-string](https://github.com/ranitadhikari2023/LeetCode/tree/master/0481-magical-string) |
@@ -285,4 +286,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0077-combinations](https://github.com/ranitadhikari2023/LeetCode/tree/master/0077-combinations) |
+| [0093-restore-ip-addresses](https://github.com/ranitadhikari2023/LeetCode/tree/master/0093-restore-ip-addresses) |
 <!---LeetCode Topics End-->
