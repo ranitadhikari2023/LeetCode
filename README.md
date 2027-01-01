@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/ranitadhikari2023/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ranitadhikari2023/LeetCode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/ranitadhikari2023/LeetCode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/ranitadhikari2023/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/ranitadhikari2023/LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -287,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0077-combinations](https://github.com/ranitadhikari2023/LeetCode/tree/master/0077-combinations) |
 | [0093-restore-ip-addresses](https://github.com/ranitadhikari2023/LeetCode/tree/master/0093-restore-ip-addresses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ranitadhikari2023/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
